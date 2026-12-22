@@ -19,3 +19,10 @@ Revision (editor pass, 2026-12-22): re-read main.py and README.md after
 the first commit, verified the entry is exactly 1024x1024 PNG, 374638 bytes, under the 1 MiB gate,
 and confirmed the three live make.fun badges and the About homepage/topics.
 Entry unchanged.
+
+Revision 2 (builder verification, 2026-12-22): builder-verifier re-read
+main.py, README.md and SESSION.md, viewed entry.png (sleepy tuxedo cat in
+a green vest on a convenience-store counter serving a tiny mouse customer
+holding a cheese snack), and verified with
+MAKEFUN_OUTPUT_DIR=/tmp/catshift-check python3 main.py that it writes a
+1024x1024 PNG, 374638 bytes, under the 1 MiB gate. Entry unchanged.
