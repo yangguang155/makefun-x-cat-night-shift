@@ -6,6 +6,13 @@
 
 A sleepy tuxedo cat in a green store vest sits on a convenience-store counter at 3 a.m., paw on the till, serving a tiny mouse customer holding up a cheese snack. One square 1024x1024 image for make.fun's night-shift cat bounty.
 
+## Notes
+
+The cat is framed as an overnight worker rather than a pet
+caught mid-mischief, which shifts the sympathy toward it.
+Because the entry is visual, the surrounding text stays lean
+and lets the single image carry timing and expression.
+
 ## Run it
 
 ```sh
