@@ -14,3 +14,8 @@ on 160px thumbnails (tuxedo cat serving a mouse won 2-0). Final image is
 Usage: model Muse Spark plus image generation; builder session plus one
 blind-judge subagent session; token usage rows are attached to the
 transcript bundle via the muse-usage file at bundle time.
+
+Revision (editor pass, 2026-12-22): re-read main.py and README.md after
+the first commit, verified the entry is exactly 1024x1024 PNG, 374638 bytes, under the 1 MiB gate,
+and confirmed the three live make.fun badges and the About homepage/topics.
+Entry unchanged.
